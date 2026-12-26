@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 
-const offers = [["10000LIKES", "Developer listing", "5 Star Spins, 3 Growth Potions and 30 minutes of double luck"]];
+const offers = [["10000LIKES", "Developer listing", "5 Star Spins, 3 Growth Potions and 30 minutes of double luck"], ["5000LIKES", "Community report", "5 Star Spins, 3 Growth Potions and double Luck for 30 minutes"], ["2000LIKES", "Community report", "5 Star Spins and 30 minutes of luck. Reports differ on 3 or 4 Growth Potions."]];
 
 export function RewardCodes({ home = false }: { home?: boolean }) {
   const [message, setMessage] = useState("");
@@ -27,7 +27,7 @@ export function RewardCodes({ home = false }: { home?: boolean }) {
         </div>
       ))}
       <span role="status" aria-live="polite">{message}</span>
-      <small>Checked December 26, 2026. Redemption untested. Use the Shop. Count all four zeros.</small>
+      <small>Checked December 26, 2026. Redemption untested. Use the Shop. Count four zeros in 10000LIKES.</small>
       {home ? <Link style={{textDecoration:"underline"}} href="/codes/">Redemption steps and reward details</Link> :
         <p>Planning a reset after using a potion? Read <Link style={{textDecoration:"underline"}} href="/guides/stars-rebirths/">what changes when you make a star</Link>.</p>}
     </div>
