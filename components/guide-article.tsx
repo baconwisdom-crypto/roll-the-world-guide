@@ -1,3 +1,4 @@
+import { RewardCodes } from "./reward-codes";
 import Link from "next/link";
 import { Fragment } from "react";
 import { ActionCard } from "@/components/action-card";
@@ -227,6 +228,7 @@ export function GuideArticle({ page, locale }: { page: PageRecord; locale: Local
       {page.pageType === "Home" && <HomeMedia locale={locale} />}
       <PageWithToc items={tocItems}>
         <PageHeader eyebrow={text(page.pageStatus, locale)} title={text(page.title, locale)} summary={text(page.intro, locale)} status={text(page.spoilerLevel, locale)} />
+        {(page.page_id === "home" || page.page_id === "codes") && <RewardCodes home={page.page_id === "home"} />}
         {quickAnswer}
         {page.pageType === "Home" && <AdSlot placement="home-banner" format="responsive-banner" />}
         <div className="min-w-0 space-y-12">

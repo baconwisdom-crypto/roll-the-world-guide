@@ -134,7 +134,7 @@
       "label": {
         "en": "Guides"
       },
-      "order": 1
+      "order": 2
     }
   },
   {
@@ -590,7 +590,7 @@
       "label": {
         "en": "Stars"
       },
-      "order": 2
+      "order": 3
     }
   },
   {
@@ -860,7 +860,7 @@
       "label": {
         "en": "Upgrades"
       },
-      "order": 3
+      "order": 4
     }
   },
   {
@@ -1052,7 +1052,7 @@
       "label": {
         "en": "Finds"
       },
-      "order": 4
+      "order": 5
     }
   },
   {
@@ -1358,7 +1358,7 @@
       "label": {
         "en": "Space"
       },
-      "order": 5
+      "order": 6
     }
   },
   {
@@ -1366,27 +1366,27 @@
     "route": "/codes/",
     "section": "Guides",
     "title": {
-      "en": "Roll the World Codes: October 2026"
+      "en": "Roll the World Wiki: 10000LIKES Codes & Shop Rewards"
     },
     "description": {
-      "en": "The officially listed 1000LIKES reward, shop redemption guidance and checks for failed codes."
+      "en": "Copy 10000LIKES in Roll the World for 5 Star Spins, 3 Growth Potions and 30 minutes of double luck. Use Shop. Avoid the old code with one fewer zero."
     },
     "pageType": "GuideArticle",
     "pageStatus": {
-      "en": "Updated October 26, 2026"
+      "en": "Codes checked December 26, 2026"
     },
     "intro": {
-      "en": "The officially listed 1000LIKES reward, shop redemption guidance and checks for failed codes."
+      "en": "Copy 10000LIKES in Roll the World for 5 Star Spins, 3 Growth Potions and 30 minutes of double luck. Use Shop. Avoid the old code with one fewer zero."
     },
     "quickAnswer": {
       "title": {
         "en": "Quick answer"
       },
       "body": {
-        "en": "The official description lists 1000LIKES for 5 star spins, 3 growth potions and 2× luck for 30 minutes. Checked October 26, 2026; not redeemed on our own account."
+        "en": "Enter 10000LIKES in the Shop. The listed reward includes five Star Spins, three Growth Potions and 30 minutes of double luck. Check the timer before starting a longer run."
       },
       "status": {
-        "en": "Official description and reviewed gameplay"
+        "en": "December 26, 2026"
       }
     },
     "sections": [
@@ -1397,7 +1397,7 @@
         },
         "paragraphs": [
           {
-            "en": "This table records the developer’s advertised reward. It does not promise a repeat redemption on an account that has already claimed it."
+            "en": "Count four zeros after the 1. The October 26 code 1000LIKES had three zeros. Its status is unknown. The developer promises another code at 15,000 likes but has yet to name it."
           }
         ],
         "table": {
@@ -1415,13 +1415,13 @@
           "rows": [
             [
               {
-                "en": "1000LIKES"
+                "en": "10000LIKES"
               },
               {
                 "en": "5 star spins; 3 growth potions; 2× luck for 30 minutes"
               },
               {
-                "en": "Officially listed October 26; not personally redeemed"
+                "en": "December 26 listing, untested"
               }
             ]
           ]
@@ -1434,10 +1434,10 @@
         },
         "paragraphs": [
           {
-            "en": "Open shop from the right HUD. English code guides describe a codes tab in the shop’s lower-left. Enter 1000LIKES and use the redemption action."
+            "en": "Open shop from the right HUD. English code guides describe a codes tab in the shop’s lower-left. Enter 10000LIKES and use the redemption action."
           },
           {
-            "en": "The shop button is visible in gameplay, but the selected videos never show the code field. Tab location comes from secondary guidance and should be matched to the current UI. No invented redemption-screen image is used."
+            "en": "The Shop is visible in recorded gameplay. The lower-left tab position comes from player guides, so check the current label if the layout has changed."
           }
         ]
       },
@@ -1451,7 +1451,7 @@
             "en": "Check spelling, remove spaces and read the exact in-game response. The code may have expired or already been used. Exact error messages and account reuse rules have not been independently checked."
           },
           {
-            "en": "The official listing promises a new code at 2,000 likes. This does not establish the code text or prove release. No guessed milestone code is included."
+            "en": "A like target is a milestone. Wait for the developer to publish the next code before trying a guessed string."
           }
         ]
       },
@@ -1501,7 +1501,7 @@
       "label": {
         "en": "Codes"
       },
-      "order": 6
+      "order": 1
     }
   },
   {

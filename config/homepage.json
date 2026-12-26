@@ -28,7 +28,7 @@
       "title": "From a tiny ball to the universe",
       "paragraphs": [
         "Roll the World is an incremental Roblox game by overzeer. Start as a tiny ball, collect smaller objects and grow from grass and bugs to cars and city streets. Your size decides what you can roll up next.",
-        "Spend stardust on upgrades and equip finds that improve your run. Making stars restarts your size with stronger progression, and the sixth star at size 300 opens space. Day and night, seasonal events and rarer finds give you more to explore."
+        "Spend stardust on upgrades and equip finds that improve your run. Making stars restarts your size with stronger progression, and the sixth star at size 300 opens space. After your first Big Bang in space, move to Pangea and start rolling up dinosaur eggs."
       ],
       "stats": [
         {"label": "First star target", "value": "50 studs"},
@@ -62,6 +62,6 @@
     "keywords": "Roll the World wiki, stars, upgrades, stardust, finds, beginner guide, space"
   },
   "sidebarCodes": [
-    {"code": "1000LIKES", "rewards": "5 star spins, 3 growth potions and 2x luck for 30 minutes", "status": "Listed in the developer description; redemption not independently tested.", "href": "/codes/"}
+    {"code": "10000LIKES", "rewards": "5 star spins, 3 growth potions and 2x luck for 30 minutes", "status": "Listed in the developer description; redemption not independently tested.", "href": "/codes/"}
   ]
 }
