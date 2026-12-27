@@ -1,6 +1,6 @@
 "use client";
 import { useEffect as useSlotEffect, useRef as useSlotRef, useState as useSlotState } from "react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { siteConfig } from "@/config/site";
 import bundle from "@/config/ad-units.json";
 import type { AdPlacement } from "@/lib/types";
@@ -22,28 +22,17 @@ function NativeAd() {
  }, [unit]);
  return <div ref={host} data-ad-format="native" />;
 }
-function SizedAdSlot({ placement, format, className }: Props) {
- const host = useRef<HTMLElement>(null);
- const [width, setWidth] = useState(0);
- const [desktop, setDesktop] = useState(false);
- useEffect(() => {
-  const media = matchMedia("(min-width: 1280px) and (min-height: 700px)");
-  const update = () => setDesktop(media.matches);
-  update(); media.addEventListener("change", update);
-  const observer = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width));
-  if (host.current) observer.observe(host.current);
-  return () => { media.removeEventListener("change", update); observer.disconnect(); };
- }, []);
+function SizedAdSlot({ placement, format, className, fits }: Props & { fits: boolean }) {
  if (!siteConfig.ads.enabled || !validBundle || !siteConfig.ads.placements?.[placement]) return null;
  if (placement === "left-sticky" && format !== "vertical-rail") return null;
  const native = placement === "article-banner";
- const selected = format === "vertical-rail" ? (desktop ? "160x600" : null)
-  : format === "sidebar-square" ? (width >= 299.5 ? "300x250" : null)
-  : placement === "top-sticky" ? (width >= 320 ? "320x50" : null)
-    : placement === "home-banner" && width >= 728 ? "728x90" : null;
+ const selected = !fits ? null : format === "vertical-rail" ? ("160x600")
+  : format === "sidebar-square" ? "300x250"
+  : placement === "top-sticky" ? "320x50"
+    : placement === "home-banner" ? "728x90" : null;
  const unit = bundle.units.find(item => item.format === selected);
- return <aside ref={host} className={["ad-slot", `ad-slot--${format}`, className].filter(Boolean).join(" ")}
-  aria-label="Advertisement" data-ad-placement={placement} data-ad-state="enabled" data-ad-provider="adsterra">
+ return <aside className={["ad-slot", `ad-slot--${format}`, className].filter(Boolean).join(" ")}
+  aria-label="Advertisement" data-ad-placement={placement} data-ad-state={native || unit ? "enabled" : "unavailable"} data-ad-provider="adsterra">
   {(native || unit) && <span className="ad-slot__label">Advertisement</span>}
   {native ? <NativeAd /> : unit && <iframe title={`${unit.format} advertisement`} data-ad-format={unit.format}
    width={unit.width!} height={unit.height!} scrolling="no" style={{ border: 0, display: "block", flexShrink: 0 }}
@@ -52,7 +41,7 @@ function SizedAdSlot({ placement, format, className }: Props) {
 }
 
 // Check the real container before mounting provider scripts, including hidden rails.
-export function AdSlot(props: Parameters<typeof SizedAdSlot>[0]) {
+export function AdSlot(props: Props) {
   const marker = useSlotRef<HTMLDivElement>(null);
   const [fits, setFits] = useSlotState(false);
   const placement = props.placement;
@@ -72,6 +61,6 @@ export function AdSlot(props: Parameters<typeof SizedAdSlot>[0]) {
     window.addEventListener("resize", update);
     return () => { observer.disconnect(); window.removeEventListener("resize", update); };
   }, [placement, measured]);
-  const slot = fits ? <SizedAdSlot {...props} /> : null;
+  const slot = <SizedAdSlot {...props} fits={fits} />;
   return measured ? <div className="ad-width-check" ref={marker}>{slot}</div> : slot;
 }

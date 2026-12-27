@@ -665,7 +665,7 @@ summary::-webkit-details-marker {
 }
 
 /* Mount a single full-size banner directly below the navigation. */
-body > .site-top-ad { display:flex !important; position:sticky; top:0; z-index:45; flex:none; min-height:0; padding:0; margin:0; align-items:center; justify-content:center; width:100%; }
+body .site-top-ad { display:flex !important; position:sticky; top:0; z-index:45; flex:none; min-height:0; padding:0; margin:0; align-items:center; justify-content:center; width:100%; }
 .site-top-ad .site-top-ad__inner { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:8px; width:100%; max-width:372px; min-height:0; }
 .site-top-ad:not(:has(iframe, [data-ad-state="preview"])) .site-top-ad__close { display:none; }
 .site-top-ad .ad-slot--top-sticky, .site-top-ad .ad-measure--top-sticky { width:320px !important; max-width:100%; flex:0 0 320px; padding:0 !important; border:none; gap:0; margin:0; min-height:0; height:auto; }
