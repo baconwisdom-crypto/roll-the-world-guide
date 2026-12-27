@@ -28,8 +28,8 @@ export default function EnglishLayout({ children }: { children: ReactNode }) {
       <body className={["flex min-h-screen flex-col", adChrome.top && "has-top-ad", adChrome.left && "has-left-ad"].filter(Boolean).join(" ")}>
         <GoogleAnalytics />
         <JsonLd data={webSiteJsonLd} />
-        <AdChrome />
         <SiteHeader locale={defaultLocale} />
+        <AdChrome />
         <div className={siteConfig.architecture?.enabled ? "arch-site-container" : "mx-auto grid w-full max-w-7xl flex-1 gap-6 px-4 py-6 sm:px-6 sm:py-8 lg:grid-cols-[15rem_minmax(0,1fr)]"}>
           {!siteConfig.architecture?.enabled && <WikiSidebar locale={defaultLocale} />}
           <main className="page-content min-w-0">{children}</main>

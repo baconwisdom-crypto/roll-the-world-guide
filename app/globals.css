@@ -663,3 +663,26 @@ summary::-webkit-details-marker {
     animation: none;
   }
 }
+
+/* Mount a single full-size banner directly below the navigation. */
+.site-top-ad { display:flex; position:sticky; top:0; z-index:45; flex:none; min-height:0; padding:0; margin:0; align-items:center; justify-content:center; width:100%; }
+.site-top-ad .site-top-ad__inner { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:8px; width:100%; max-width:372px; min-height:0; }
+.site-top-ad:not(:has(iframe, [data-ad-state="preview"])) .site-top-ad__close { display:none; }
+.site-top-ad .ad-slot--top-sticky, .site-top-ad .ad-measure--top-sticky { width:320px !important; max-width:100%; flex:0 0 320px; padding:0 !important; border:none; gap:0; margin:0; min-height:0; height:auto; }
+.site-top-ad .ad-slot--top-sticky[data-ad-state="enabled"] { display:flex; height:50px; justify-content:center; align-items:center; overflow:visible; }
+.site-top-ad .ad-slot--top-sticky .ad-slot__label { display:none; }
+.site-top-ad iframe { display:block; width:320px; height:50px; border:0; }
+.site-top-ad .site-top-ad__close { width:44px; height:44px; flex:none; }
+.has-top-ad:has(.site-top-ad iframe) { --ad-chrome-height:50px; }
+html:has(.site-top-ad iframe) { scroll-padding-top:62px; }
+.ad-width-check { min-width:0; width:100%; }
+.ad-width-check:empty { height:0; margin:0; padding:0; }
+.ad-width-check .ad-slot--responsive-banner { padding:0 !important; border:0; width:100%; max-width:100%; }
+.ad-slot[data-ad-state="unavailable"], .ad-slot[data-ad-state="enabled"]:empty { margin:0 !important; min-height:0 !important; height:0 !important; padding:0 !important; border:none !important; }
+@media(max-width:371.98px) {
+ .site-top-ad .site-top-ad__inner { flex-direction:column; gap:4px; }
+ .site-top-ad .ad-slot--top-sticky, .site-top-ad .ad-measure--top-sticky { flex:none; }
+ .site-top-ad .site-top-ad__close { align-self:flex-end; height:28px; }
+ .has-top-ad:has(.site-top-ad iframe) { --ad-chrome-height:82px; }
+ html:has(.site-top-ad iframe) { scroll-padding-top:92px; }
+}
